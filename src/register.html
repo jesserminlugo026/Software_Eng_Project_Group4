@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EAC Cavite - Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>User Registration</h1>
+  <form id="registerForm">
+    <label>Full Name</label>
+    <input type="text" id="fullName" required>
+
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <label>Password</label>
+    <input type="password" id="password" required>
+
+    <label>Enrollee Type</label>
+    <select id="enrolleeType" required>
+      <option value="">-- Select --</option>
+      <option value="new">New Student</option>
+      <option value="transferee">Transferee</option>
+      <option value="returnee">Returnee</option>
+    </select>
+
+    <button type="submit">Register</button>
+  </form>
+  <script src="js/register.js"></script>
+</body>
+</html>
